@@ -1,0 +1,110 @@
+_version: 31
+anticheat:
+  obfuscation:
+    items:
+      all-models:
+        also-obfuscate: []
+        dont-obfuscate: []
+        sanitize-count: false
+      enable-item-obfuscation: false
+      model-overrides: {}
+block-updates:
+  disable-chorus-plant-updates: true
+  disable-mushroom-block-updates: true
+  disable-noteblock-updates: true
+  disable-tripwire-updates: true
+chunk-loading-advanced:
+  auto-config-send-distance: true
+  player-max-concurrent-chunk-generates: 0
+  player-max-concurrent-chunk-loads: 0
+chunk-loading-basic:
+  player-max-chunk-generate-rate: -1.0
+  player-max-chunk-load-rate: -1.0
+  player-max-chunk-send-rate: -1.0
+# >>> ADJUST worker-threads BASED ON YOUR SANDBOX CPU <<<
+# Run: nproc
+# Set to: min(cores - 2, 10)
+chunk-system:
+  io-threads: 4
+  worker-threads: 8
+collisions:
+  enable-player-collisions: false
+  send-full-pos-for-hard-colliding-entities: false
+commands:
+  suggest-player-names-when-null-tab-completions: false
+console:
+  enable-brigadier-completions: false
+  enable-brigadier-highlighting: false
+  has-all-permissions: true
+item-validation:
+  book:
+    author: 8192
+    page: 16384
+    title: 8192
+  book-size:
+    page-max: 2560
+    total-multiplier: 0.98
+  display-name: 8192
+  lore-line: 8192
+  resolve-selectors-in-books: false
+messages:
+  kick:
+    authentication-servers-down: ''
+    connection-throttle: ''
+    flying-player: ''
+    flying-vehicle: ''
+  no-permission: ''
+  use-display-name-in-quit-message: false
+misc:
+  chat-threads:
+    chat-executor-core-size: -1
+    chat-executor-max-size: -1
+  compression-level: default
+  enable-nether: false
+  fix-far-end-terrain-generation: false
+  load-permissions-yml-before-plugins: true
+  max-joins-per-tick: 1
+  region-file-cache-size: 1024
+  send-full-pos-for-item-entities: false
+  use-alternative-luck-formula: false
+packet-limiter:
+  all-packets:
+    action: KICK
+    interval: 7.0
+    max-packet-rate: 500.0
+  kick-message: ''
+  overrides: {}
+player-auto-save:
+  max-per-tick: -1
+  rate: -1
+proxies:
+  bungee-cord:
+    online-mode: false
+  proxy-protocol: false
+  velocity:
+    enabled: false
+    online-mode: false
+    secret: ''
+scoreboards:
+  save-empty-scoreboard-teams: false
+  track-plugin-scoreboards: false
+spam-limiter:
+  incoming-packet-threshold: 9999
+  recipe-spam-increment: 1
+  recipe-spam-limit: 9999
+  tab-spam-increment: 1
+  tab-spam-limit: 9999
+spark:
+  enable-immediately: false
+  enabled: false
+unsupported-settings:
+  allow-headless-pistons: false
+  allow-permanent-block-break-exploits: false
+  allow-piston-duplication: false
+  allow-unsafe-end-portal-teleportation: false
+  perform-username-validation: false
+update-checker:
+  enabled: false
+watchdog:
+  early-warning-delay: 600000
+  early-warning-every: 600000

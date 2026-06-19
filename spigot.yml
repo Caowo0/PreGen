@@ -1,0 +1,86 @@
+settings:
+  debug: false
+  user-cache-size: 1000
+  player-shuffle: 0
+  netty-threads: 2
+  moved-wrongly-threshold: 0.0625
+  moved-too-quickly-multiplier: 10.0
+  save-user-cache-on-stop-only: true
+  bungeecord: false
+  timeout-time: 300
+  restart-on-crash: false
+  log-villager-deaths: false
+  log-named-deaths: false
+players:
+  disable-saving: true
+messages:
+  whitelist: You are not whitelisted on this server!
+  unknown-command: Unknown command.
+  server-full: The server is full!
+  outdated-client: Outdated client! Please use {0}
+  outdated-server: Outdated server! I'm still on {0}
+  restart: Server is restarting
+advancements:
+  disable-saving: true
+config-version: 13
+commands:
+  log: false
+  replace-commands:
+  - setblock
+  - summon
+  - testforblock
+  - tellraw
+  tab-complete: 0
+  send-namespaced: false
+  silent-commandblock-console: true
+stats:
+  disable-saving: true
+  forced-stats: {}
+world-settings:
+  default:
+    below-zero-generation-in-existing-chunks: true
+    merge-radius:
+      item: 0.0
+      exp: 0.0
+    ticks-per:
+      hopper-transfer: 1000
+      hopper-check: 1000
+    hopper-amount: 1
+    hopper-can-load-chunks: false
+    item-despawn-rate: 1
+    mob-spawn-range: 0
+    entity-activation-range:
+      animals: 1
+      monsters: 1
+      raiders: 1
+      misc: 1
+      water: 1
+      villagers: 1
+      flying-monsters: 1
+      wake-up-inactive:
+        animals-max-per-tick: 1
+        animals-every: 99999
+        animals-for: 1
+        monsters-max-per-tick: 1
+        monsters-every: 99999
+        monsters-for: 1
+        villagers-max-per-tick: 1
+        villagers-every: 99999
+        villagers-for: 1
+        flying-monsters-max-per-tick: 1
+        flying-monsters-every: 99999
+        flying-monsters-for: 1
+      tick-inactive-villagers: false
+      ignore-spectators: true
+    entity-tracking-range:
+      players: 16
+      animals: 8
+      monsters: 8
+      misc: 8
+      display: 8
+      other: 8
+    nerf-spawner-mobs: true
+    max-tnt-per-tick: 1
+    simulation-distance: default
+    view-distance: default
+    verbose: false

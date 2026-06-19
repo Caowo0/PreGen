@@ -1,0 +1,111 @@
+_version: 31
+# =============================================
+#  ANTI-XRAY DISABLED - Critical for gen speed
+# =============================================
+anticheat:
+  anti-xray:
+    enabled: false
+chunks:
+  auto-save-interval: -1
+  delay-chunk-unloads-by: 1s
+  entity-per-chunk-save-limit:
+    arrow: 0
+    ender_pearl: 0
+    experience_orb: 0
+    fireball: 0
+    small_fireball: 0
+    snowball: 0
+  fixed-chunk-inhabited-time: 0
+  flush-regions-on-save: false
+  max-auto-save-chunks-per-tick: 0
+  prevent-moving-into-unloaded-chunks: false
+collisions:
+  allow-player-cramming-damage: false
+  allow-vehicle-collisions: false
+  fix-climbing-bypassing-cramming-rule: false
+  max-entity-collisions: 0
+  only-players-collide: true
+entities:
+  armor-stands:
+    do-collision-entity-lookups: false
+    tick: false
+  behavior:
+    baby-zombie-movement-modifier: 0.5
+    disable-chest-cat-detection: true
+    disable-creeper-lingering-effect: true
+    disable-player-crits: true
+    nerf-pigmen-from-nether-portals: true
+    phantoms-do-not-spawn-on-creative-players: true
+    pillager-patrols:
+      disable: true
+    should-remove-dragon: true
+    spawner-nerfed-mobs-should-jump: false
+    zombie-villager-infection-chance: 0
+    zombies-target-turtle-eggs: false
+  markers:
+    tick: false
+  spawning:
+    all-chunks-are-slime-chunks: false
+    count-all-mobs-for-spawning: false
+    despawn-range-shape: ELLIPSOID
+    disable-mob-spawner-spawn-egg-transformation: true
+    duplicate-uuid:
+      mode: SAFE_REGEN
+      safe-regen-delete-range: 32
+    filter-bad-tile-entity-nbt-from-falling-blocks: true
+    iron-golems-can-spawn-in-air: false
+    per-player-mob-spawns: false
+    spawn-limits:
+      ambient: 0
+      axolotls: 0
+      creature: 0
+      monster: 0
+      underground_water_creature: 0
+      water_ambient: 0
+      water_creature: 0
+environment:
+  disable-explosion-knockback: true
+  disable-ice-and-snow: true
+  disable-thunder: true
+  fire-tick-delay: 999999
+  frosted-ice:
+    enabled: false
+  optimize-explosions: true
+  treasure-maps:
+    enabled: false
+feature-seeds:
+  generate-random-seeds-for-all: false
+fishing-time-range:
+  maximum: 600
+  minimum: 100
+fixes:
+  disable-unloaded-chunk-enderpearl-exploit: true
+  fix-items-merging-through-walls: false
+hopper:
+  cooldown-when-full: true
+  disable-move-event: true
+  ignore-occluding-blocks: true
+lootables:
+  auto-replenish: false
+max-growth-height:
+  bamboo:
+    max: 16
+    min: 11
+  cactus: 3
+  reeds: 3
+misc:
+  redstone-implementation: VANILLA
+  update-pathfinding-on-block-update: false
+scoreboards:
+  allow-non-player-entities-on-scoreboards: false
+tick-rates:
+  container-update: 999999
+  dry-farmland: 999999
+  grass-spread: 999999
+  mob-spawner: 999999
+  wet-farmland: 999999
+unsupported-settings:
+  disable-world-ticking-when-empty: true
+  ticking:
+    block-entities: false
+    chunks: false
